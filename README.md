@@ -5,7 +5,7 @@
 [![Issues](https://img.shields.io/github/issues/franck-paul/gravatar)](https://github.com/franck-paul/gravatar/issues)
 [![License](https://img.shields.io/github/license/franck-paul/gravatar)](https://github.com/franck-paul/gravatar/blob/main/LICENSE)
 
-## Description
+## Présentation
 
 Ce plugin se charge d’afficher les Gravatars des auteurs des billets et/ou des commentaires sur votre blog.
 
