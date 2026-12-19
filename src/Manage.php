@@ -181,7 +181,10 @@ class Manage
             $url_test .= ($libravatar ? '?' : '&') . 'd=' . $default;
         }
 
-        App::backend()->page()->openModule(My::name());
+        App::backend()->page()->openModule(
+            My::name(),
+            App::backend()->page()->jsConfirmClose('gv_params')
+        );
 
         echo App::backend()->page()->breadcrumb(
             [
