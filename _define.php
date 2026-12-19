@@ -18,9 +18,9 @@ if (isset($this) && is_object($this) && method_exists($this, 'registerModule') &
         'Gravatar',
         'Add Gravatar/Libravatar images to your posts and comments authors',
         'Franck Paul',
-        '7.1',
+        '7.2',
         [
-            'date'     => '2026-11-07T16:54:09+0100',
+            'date'     => '2026-12-19T10:45:00+0100',
             'requires' => [
                 ['core', '2.39'],
                 ['TemplateHelper'],
